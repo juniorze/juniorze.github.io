@@ -1,168 +1,151 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Junior Silva — Systems Analyst, Change Manager, SRE enthusiast and automation builder." />
-  <meta name="theme-color" content="#111318" />
-  <title>Junior Silva | Systems, Reliability & Automation</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="José Wilson da Silva Junior: Senior Systems Analyst working in production operations, SRE, incident and change management.">
+<title>José Wilson da Silva Junior | Senior Systems Analyst</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f1115;--panel:#161a21;--line:#262c36;--text:#e6e9ef;--muted:#9aa3b2;--accent:#4fd1a5;--crit:#ff6b6b;--warn:#f5c35b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,sans-serif}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:880px;margin:0 auto;padding:56px 24px 80px}
+header{border-bottom:1px solid var(--line);padding-bottom:32px;margin-bottom:40px}
+h1{font-size:2.2rem;line-height:1.2;margin:0 0 8px}
+.role{color:var(--accent);font:500 .95rem "JetBrains Mono",monospace;margin:0 0 16px}
+.meta{color:var(--muted);font-size:.95rem;margin:0}
+.meta a{margin-right:16px}
+h2{font:600 .8rem "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:48px 0 16px}
+p{margin:0 0 14px}
+.job{margin-bottom:28px}
+.job h3{margin:0;font-size:1.1rem}
+.job .when{color:var(--muted);font-size:.9rem;margin:2px 0 10px}
+ul{margin:0;padding-left:20px}li{margin-bottom:6px}
+.project{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:28px}
+.project h3{margin:0 0 4px;font-size:1.3rem}
+.tag{display:inline-block;font:500 .75rem "JetBrains Mono",monospace;border:1px solid var(--line);border-radius:4px;padding:2px 8px;margin:0 6px 6px 0;color:var(--muted)}
+.tag.c{color:var(--crit);border-color:#5a2a2a}.tag.w{color:var(--warn);border-color:#5a4a22}.tag.o{color:var(--accent);border-color:#1f4a3d}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:8px 32px}
+.cols h4{margin:18px 0 6px;font-size:.95rem}
+.skills div{margin-bottom:10px}.skills b{display:inline-block;min-width:150px;color:var(--muted);font-weight:500}
+footer{margin-top:56px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padding-top:20px}
+@media(max-width:640px){.cols{grid-template-columns:1fr}h1{font-size:1.7rem}.skills b{display:block}}
+</style>
 </head>
 <body>
-  <div class="noise" aria-hidden="true"></div>
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="Página inicial">
-      <span class="brand-mark">JS</span>
-      <span class="brand-text">Junior Silva</span>
-    </a>
-    <nav class="nav" aria-label="Navegação principal">
-      <a href="#profile">Perfil</a>
-      <a href="#work">Atuação</a>
-      <a href="#stack">Stack</a>
-      <a href="#contact">Contato</a>
-    </nav>
-  </header>
+<div class="wrap">
 
-  <main id="top">
-    <section class="hero section-grid">
-      <div class="hero-copy">
-        <p class="eyebrow">Systems Analyst • Change Manager • SRE Focus</p>
-        <h1>Construindo sistemas mais confiáveis, processos mais inteligentes e automações com propósito.</h1>
-        <p class="hero-description">
-          Profissional de tecnologia formado em Análise e Desenvolvimento de Sistemas, com mais de 15 anos de experiência em TI, atuação em ambientes corporativos e foco atual em SRE, governança de mudanças, automação de processos e soluções com IA.
-        </p>
-        <div class="hero-actions">
-          <a class="button primary" href="https://www.linkedin.com/in/jose-wilson-jr/" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a class="button ghost" href="https://github.com/juniorze" target="_blank" rel="noreferrer">GitHub</a>
-        </div>
-      </div>
+<header>
+  <h1>José Wilson da Silva Junior</h1>
+  <p class="role">Senior Systems Analyst · Production Operations · SRE · Change Manager</p>
+  <p class="meta">Curitiba, Paraná, Brazil · Remote</p>
+  <p class="meta" style="margin-top:10px">
+    <a href="https://www.linkedin.com/in/jose-wilson-jr/">LinkedIn</a>
+    <a href="https://github.com/juniorze">GitHub</a>
+    <a href="https://github.com/juniorze/Nagstamon">Nagstamon fork</a>
+  </p>
+</header>
 
-      <aside class="console-card" aria-label="Painel de status profissional">
-        <div class="console-topbar">
-          <span></span><span></span><span></span>
-          <strong>system-status</strong>
-        </div>
-        <div class="console-body">
-          <div class="status-line"><span>Change Management</span><b>OPERATIONAL</b></div>
-          <div class="meter"><i style="width: 98%"></i></div>
-          <div class="status-line"><span>Reliability</span><b>FOCUSED</b></div>
-          <div class="meter"><i style="width: 92%"></i></div>
-          <div class="status-line"><span>Automation</span><b>ACTIVE</b></div>
-          <div class="meter"><i style="width: 95%"></i></div>
-          <div class="status-line"><span>AI Engineering</span><b>BUILDING</b></div>
-          <div class="meter"><i style="width: 74%"></i></div>
-          <pre><code>&gt; manual_work.detected()
-&gt; automation.pipeline.build()
-&gt; reliability.improve()</code></pre>
-        </div>
-      </aside>
-    </section>
+<section>
+  <h2>Summary</h2>
+  <p>13+ years in IT, the last 7 in production support for critical systems in the financial and automotive sectors. I work on an SRE team handling incidents, monitoring, troubleshooting, war rooms, root cause analysis, and change management. When something breaks at 3 a.m., I'm one of the people who gets the call and stays until the service is stable and the post-mortem is written.</p>
+  <p>I write Python and Shell Script automation to remove manual work. Root cause work cut recurring tickets from about 230 a month to 10–15, and automating the CDB closing process took it from roughly 3 hours to 20–30 minutes.</p>
+</section>
 
-    <section id="profile" class="section profile-section">
-      <div class="section-heading">
-        <p class="eyebrow">Perfil</p>
-        <h2>Operação, controle e evolução técnica.</h2>
-      </div>
-      <div class="profile-card">
-        <p>
-          Sou Analista de Sistemas e atuo como Change Manager, responsável pelo controle e governança de mudanças em ambiente corporativo. Minha base profissional está em suporte, sistemas, operação e melhoria contínua; meu foco atual é aproximar essa experiência de práticas de SRE, automação e inteligência artificial aplicada.
-        </p>
-        <p>
-          Gosto de transformar rotina operacional em processo mensurável, processo repetitivo em automação e decisões técnicas em soluções mais confiáveis. Tecnologia, para mim, precisa resolver problema real, reduzir risco e sustentar crescimento.
-        </p>
-      </div>
-    </section>
-
-    <section id="work" class="section">
-      <div class="section-heading">
-        <p class="eyebrow">Atuação</p>
-        <h2>Onde concentro energia hoje.</h2>
-      </div>
-      <div class="cards-grid">
-        <article class="card">
-          <span class="card-index">01</span>
-          <h3>Change Management</h3>
-          <p>Controle de GMUD, análise de impacto, governança operacional e redução de risco em mudanças críticas.</p>
-        </article>
-        <article class="card">
-          <span class="card-index">02</span>
-          <h3>SRE & Observability</h3>
-          <p>Interesse crescente em confiabilidade, métricas, incidentes, monitoração, alertas e melhoria contínua de sistemas.</p>
-        </article>
-        <article class="card">
-          <span class="card-index">03</span>
-          <h3>Automation</h3>
-          <p>Automação de processos, workflows, integrações e rotinas que não deveriam depender de execução manual.</p>
-        </article>
-        <article class="card">
-          <span class="card-index">04</span>
-          <h3>AI Solutions</h3>
-          <p>Construção de soluções com IA, agentes, RAG local e automações inteligentes para problemas operacionais reais.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section split-section">
+<section>
+  <h2>Featured project</h2>
+  <div class="project">
+    <h3><a href="https://github.com/juniorze/Nagstamon">Nagstamon fork for Nagios and Zabbix</a></h3>
+    <p style="color:var(--muted);margin-bottom:14px">Python · Qt · Windows 11 · GPLv2 · active development</p>
+    <p>Nagstamon has been on my desktop through most of my years in operations: a tray icon, a pop-up when something fails, one click to see what's down. The original project, by Henri Wahl and contributors, supports a long list of monitoring servers. In my work only Nagios and Zabbix matter, so I forked it, removed the rest, and started adding what I kept missing during shifts.</p>
+    <p>During an incident you jump between the monitoring screen, chat, a spreadsheet, and your notes to answer basic questions. When did this start? Has it happened before? Who's on it? What goes to the next shift? The fork puts those answers inside the client.</p>
+    <div style="margin:6px 0 4px">
+      <span class="tag o">Nagios</span><span class="tag o">Zabbix (problem-based)</span><span class="tag w">Dynatrace API v2 · experimental</span><span class="tag c">Dark NOC theme</span>
+    </div>
+    <div class="cols">
       <div>
-        <p class="eyebrow">Mindset</p>
-        <h2>Menos ruído. Mais confiabilidade.</h2>
+        <h4>Incident context</h4>
+        <ul>
+          <li>Local alert history with timeline, search, and changed-message marks</li>
+          <li>Shift summary, recurrence, response time, and availability reports (CSV, JSON, PDF)</li>
+          <li>Dashboard by priority, status, monitor, weekday, and hour</li>
+          <li>P1–P5 priority columns from your own rules, with time left to acknowledge and resolve</li>
+          <li>Alert owner and shift handover notes</li>
+        </ul>
       </div>
-      <div class="principles">
-        <div><strong>Measure</strong><span>Antes de agir, medir.</span></div>
-        <div><strong>Govern</strong><span>Mudança sem controle vira risco.</span></div>
-        <div><strong>Automate</strong><span>Trabalho repetitivo pede sistema.</span></div>
-        <div><strong>Improve</strong><span>Sistema bom evolui com disciplina.</span></div>
+      <div>
+        <h4>Automation and integration</h4>
+        <ul>
+          <li>Automatic downtime for selected WARNING alerts, and up to three maintenance windows (GMUD)</li>
+          <li>Local scripts triggered by alert states, with a simulation mode</li>
+          <li>Signed JSON webhook with retries that survive a restart</li>
+          <li>Telegram notifications and commands, with confirmation before state changes</li>
+          <li>Local MCP integration to query problems and request acknowledgements, downtime, and rechecks</li>
+        </ul>
       </div>
-    </section>
-
-    <section id="stack" class="section">
-      <div class="section-heading">
-        <p class="eyebrow">Stack</p>
-        <h2>Tecnologias e ferramentas em uso.</h2>
-      </div>
-      <div class="stack-board">
-        <div class="stack-group">
-          <h3>Development</h3>
-          <div class="tags"><span>Node.js</span><span>TypeScript</span><span>React</span><span>Vite</span><span>Tailwind CSS</span></div>
-        </div>
-        <div class="stack-group">
-          <h3>Operations</h3>
-          <div class="tags"><span>Linux</span><span>Grafana</span><span>Nagios</span><span>Jenkins</span><span>Git</span></div>
-        </div>
-        <div class="stack-group">
-          <h3>Automation</h3>
-          <div class="tags"><span>n8n</span><span>APIs</span><span>Webhooks</span><span>MQTT</span><span>Home Assistant</span></div>
-        </div>
-        <div class="stack-group">
-          <h3>Data</h3>
-          <div class="tags"><span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span><span>Python</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section quote-section">
-      <blockquote>
-        “Good systems scale. Reliable systems survive.”
-      </blockquote>
-      <p>Fé, responsabilidade e disciplina como base; tecnologia como ferramenta para construir com ordem, propósito e eficiência.</p>
-    </section>
-  </main>
-
-  <footer id="contact" class="site-footer">
-    <div>
-      <strong>Junior Silva</strong>
-      <p>Systems Analyst • Change Manager • Automation Builder</p>
     </div>
-    <div class="footer-links">
-      <a href="mailto:junior.ze.jw@gmail.com">Email</a>
-      <a href="https://www.linkedin.com/in/jose-wilson-jr/" target="_blank" rel="noreferrer">LinkedIn</a>
-      <a href="https://github.com/juniorze" target="_blank" rel="noreferrer">GitHub</a>
-    </div>
-  </footer>
+    <p style="margin-top:16px;color:var(--muted);font-size:.92rem">No installer yet. It runs from source with Python and reuses existing Nagstamon profiles.</p>
+  </div>
+</section>
 
-  <script src="script.js"></script>
+<section>
+  <h2>Experience</h2>
+  <div class="job">
+    <h3>Senior Systems Analyst · Mobilize Financial Services</h3>
+    <p class="when">May 2021 – Present · Indirect contract · Remote</p>
+    <ul>
+      <li>L2 support for CDB, Renault/Nissan auto financing and payments, and Open Finance systems; war room lead until services recover</li>
+      <li>Monitoring and observability with Dynatrace and Elastic</li>
+      <li>CDB closing automation with Python and SQL, integrated with Autbank services</li>
+      <li>Change Manager: change request (GMUD) lifecycle, CAB, risk assessment, release coordination</li>
+      <li>Incident and problem management, RCA, and Fact-Cause-Action reviews; AWS (EC2, RDS, S3, Cognito) and Rancher</li>
+    </ul>
+  </div>
+  <div class="job">
+    <h3>Senior Systems Support Analyst · MICHELIN Connected Fleet</h3>
+    <p class="when">Jan 2020 – Present · Contractor · Remote</p>
+    <ul>
+      <li>L3 incidents and high-severity crises as part of the SRE team</li>
+      <li>Incident log for critical incidents that feeds FCA, RCA, and post-mortems</li>
+      <li>Nagios alerting, Linux troubleshooting, RabbitMQ and ActiveMQ queues, Jenkins and Rundeck jobs</li>
+      <li>PostgreSQL and Oracle analysis; Python and Shell Script automation; training for L1 and L2</li>
+    </ul>
+  </div>
+  <div class="job">
+    <h3>IT Support Analyst · Abix Tecnologia</h3>
+    <p class="when">Feb 2017 – Jan 2020</p>
+    <ul><li>Linux and Windows servers, network services, backups (Bacula, Rsync), Zabbix monitoring</li></ul>
+  </div>
+  <div class="job">
+    <h3>Earlier roles</h3>
+    <p class="when">2008 – 2017</p>
+    <ul>
+      <li>IT Technician, World Sign do Brasil (2015–2017)</li>
+      <li>IT Support Analyst, Telecorp (2012–2015)</li>
+      <li>PPC Analyst and ISO 9001 internal auditor, Thexcar Automotiva (2009–2012)</li>
+    </ul>
+  </div>
+</section>
+
+<section class="skills">
+  <h2>Skills</h2>
+  <div><b>Operations</b>Incident and problem management, war rooms, RCA, change management (GMUD, CAB)</div>
+  <div><b>Monitoring</b>Nagios, Zabbix, Dynatrace, Elastic</div>
+  <div><b>Platforms</b>Linux, Windows, AWS, Rancher, RabbitMQ, ActiveMQ, Jenkins, Rundeck, Jira</div>
+  <div><b>Data</b>SQL, PostgreSQL, Oracle, SQL Server</div>
+  <div><b>Automation</b>Python, Shell Script</div>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <p>Systems Analysis and Development · UNINTER Centro Universitário Internacional</p>
+</section>
+
+<footer>Last updated December 2026.</footer>
+</div>
 </body>
 </html>
